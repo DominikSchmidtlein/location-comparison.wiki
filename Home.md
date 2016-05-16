@@ -1,4 +1,4 @@
-#Welcome to Location comparison
+#Welcome to Location Comparison
 
 ###Introduction
 Location comparison is, as the title suggests, an application for comparing locations based on: travel mode, distance and duration of travel. The application also simultaneously displays multiple locations and directions (optional) on a map.
